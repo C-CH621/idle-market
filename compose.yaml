@@ -1,0 +1,102 @@
+name: idle-market
+services:
+  db:
+    image: ${DB_IMAGE:-opengauss/opengauss-server:7.0.0-RC3.B025-amd64-openEuler22.03@sha256:fb96626a24a0a5778f5566e361372c20567dad8f60159357a8425cb2f17d3511}
+    platform: linux/amd64
+    environment:
+      GS_PASSWORD: ${GS_PASSWORD:?Configure dedicated local credentials in .env}
+      GS_USER_PASSWORD: ${GS_PASSWORD:?Configure dedicated local credentials in .env}
+      GS_USERNAME: bootstrap_login
+      GS_PORT: "5432"
+      GS_DB: postgres
+      IDENTITY_DB_PASSWORD: ${IDENTITY_DB_PASSWORD:?Configure IDENTITY_DB_PASSWORD}
+      TRADE_DB_PASSWORD: ${TRADE_DB_PASSWORD:?Configure TRADE_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:${DB_PORT:-15432}:5432"
+    volumes:
+      - gauss-data:/var/lib/opengauss
+      - ./db:/project-db:ro
+    shm_size: 256mb
+    healthcheck:
+      test: ["CMD-SHELL", "su - omm -c \"gsql -d postgres -p 5432 -tAc 'SELECT 1'\" | grep -qx 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 45s
+    restart: unless-stopped
+  identity:
+    image: ${IMAGE_PREFIX:-idle-market/}identity:${RELEASE_TAG:-local-stage67}
+    platform: linux/amd64
+    environment:
+      DB_JDBC_BASE: jdbc:opengauss://db:5432/postgres
+      IDENTITY_DB_PASSWORD: ${IDENTITY_DB_PASSWORD:?Configure IDENTITY_DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?Configure JWT_SECRET or dot-source scripts/compose-env.ps1}
+      JWT_TTL_SECONDS: ${JWT_TTL_SECONDS:-7200}
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "bash", "/app/healthcheck.sh", "18081", "/api/auth/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 30s
+    restart: unless-stopped
+  trade:
+    image: ${IMAGE_PREFIX:-idle-market/}trade:${RELEASE_TAG:-local-stage67}
+    platform: linux/amd64
+    environment:
+      DB_JDBC_BASE: jdbc:opengauss://db:5432/postgres
+      TRADE_DB_PASSWORD: ${TRADE_DB_PASSWORD:?Configure TRADE_DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?Configure JWT_SECRET}
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?Configure INTERNAL_API_TOKEN or dot-source scripts/compose-env.ps1}
+      IDENTITY_BASE_URL: http://identity:18081
+      TRADE_AI_BASE_URL: http://ai:18083
+    depends_on:
+      db: {condition: service_healthy}
+      identity: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "bash", "/app/healthcheck.sh", "18082", "/api/trade/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 30s
+    restart: unless-stopped
+  ai:
+    image: ${IMAGE_PREFIX:-idle-market/}ai:${RELEASE_TAG:-local-stage67}
+    platform: linux/amd64
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Configure JWT_SECRET}
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?Configure INTERNAL_API_TOKEN}
+      IDENTITY_BASE_URL: http://identity:18081
+      TRADE_BASE_URL: http://trade:18082
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-flash}
+      DEEPSEEK_TIMEOUT_MS: ${DEEPSEEK_TIMEOUT_MS:-8000}
+    depends_on:
+      identity: {condition: service_healthy}
+      trade: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "bash", "/app/healthcheck.sh", "18083", "/api/ai/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 30s
+    restart: unless-stopped
+  web:
+    image: ${IMAGE_PREFIX:-idle-market/}web:${RELEASE_TAG:-local-stage67}
+    platform: linux/amd64
+    ports:
+      - "${WEB_BIND:-127.0.0.1}:${WEB_PORT:-8080}:80"
+    depends_on:
+      identity: {condition: service_healthy}
+      trade: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/healthz | grep -qx UP"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 5s
+    restart: unless-stopped
+volumes:
+  gauss-data:
+

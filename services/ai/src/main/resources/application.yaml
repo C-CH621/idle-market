@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: ai
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+auth:
+  internal-token: ${INTERNAL_API_TOKEN:}
+  jwt-secret: ${JWT_SECRET}
+  identity-base-url: ${IDENTITY_BASE_URL:http://127.0.0.1:18081}
+server:
+  address: ${AI_BIND_ADDRESS:0.0.0.0}
+  port: ${AI_PORT:18083}
+  error:
+    include-message: never
+    include-stacktrace: never
+  tomcat:
+    max-http-form-post-size: 128KB
+deepseek:
+  api-key: ${DEEPSEEK_API_KEY:}
+  model: ${DEEPSEEK_MODEL:deepseek-flash}
+  timeout-ms: ${DEEPSEEK_TIMEOUT_MS:8000}
+trade:
+  base-url: ${TRADE_BASE_URL:http://127.0.0.1:18082}
+

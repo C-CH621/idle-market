@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: trade
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+  datasource:
+    url: ${DB_JDBC_BASE:jdbc:opengauss://127.0.0.1:15432/postgres}?currentSchema=trade&sslmode=disable&connectTimeout=5&socketTimeout=15
+    username: trade_app
+    password: ${TRADE_DB_PASSWORD}
+    driver-class-name: org.opengauss.Driver
+    hikari:
+      maximum-pool-size: 12
+      connection-timeout: 5000
+auth:
+  internal-token: ${INTERNAL_API_TOKEN:}
+  jwt-secret: ${JWT_SECRET}
+  identity-base-url: ${IDENTITY_BASE_URL:http://127.0.0.1:18081}
+server:
+  address: ${TRADE_BIND_ADDRESS:0.0.0.0}
+  port: ${TRADE_PORT:18082}
+  error:
+    include-message: never
+    include-stacktrace: never
+  tomcat:
+    max-http-form-post-size: 128KB
+chat:
+  ai-base-url: ${TRADE_AI_BASE_URL:http://127.0.0.1:18083}
+

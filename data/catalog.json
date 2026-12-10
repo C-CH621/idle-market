@@ -1,0 +1,4045 @@
+{
+  "version": "2026.12.08-v2",
+  "description": "课程演示字典，仅列出平台支持的配置，不代表厂商全部配置。金额统一以人民币分存储。",
+  "categories": [
+    {
+      "id": "phone",
+      "label": "手机",
+      "fields": [
+        {
+          "id": "phone.brand",
+          "label": "品牌",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.brand.apple",
+              "label": "Apple",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512"
+              ]
+            },
+            {
+              "id": "phone.brand.google",
+              "label": "Google",
+              "appliesToSkuIds": [
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512"
+              ]
+            },
+            {
+              "id": "phone.brand.huawei",
+              "label": "华为",
+              "appliesToSkuIds": [
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.brand.honor",
+              "label": "荣耀",
+              "appliesToSkuIds": [
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.brand.xiaomi",
+              "label": "小米",
+              "appliesToSkuIds": [
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.brand.vivo",
+              "label": "vivo",
+              "appliesToSkuIds": [
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.brand.oppo",
+              "label": "OPPO",
+              "appliesToSkuIds": [
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.model",
+          "label": "型号",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.model.iphone17",
+              "label": "iPhone 17",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512"
+              ]
+            },
+            {
+              "id": "phone.model.iphone18_pro",
+              "label": "iPhone 18 Pro",
+              "appliesToSkuIds": [
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512"
+              ]
+            },
+            {
+              "id": "phone.model.pixel10",
+              "label": "Pixel 10",
+              "appliesToSkuIds": [
+                "phone.pixel10.12.256"
+              ]
+            },
+            {
+              "id": "phone.model.pixel11",
+              "label": "Pixel 11",
+              "appliesToSkuIds": [
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512"
+              ]
+            },
+            {
+              "id": "phone.model.mate80",
+              "label": "HUAWEI Mate 80",
+              "appliesToSkuIds": [
+                "phone.mate80.12.256",
+                "phone.mate80.12.512"
+              ]
+            },
+            {
+              "id": "phone.model.pura80_pro",
+              "label": "HUAWEI Pura 80 Pro",
+              "appliesToSkuIds": [
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.model.magic8",
+              "label": "荣耀 Magic 8",
+              "appliesToSkuIds": [
+                "phone.magic8.12.256"
+              ]
+            },
+            {
+              "id": "phone.model.magic8_pro",
+              "label": "荣耀 Magic 8 Pro",
+              "appliesToSkuIds": [
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.model.xiaomi17",
+              "label": "Xiaomi 17",
+              "appliesToSkuIds": [
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512"
+              ]
+            },
+            {
+              "id": "phone.model.xiaomi17_pro",
+              "label": "Xiaomi 17 Pro",
+              "appliesToSkuIds": [
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.model.vivo_x300",
+              "label": "vivo X300",
+              "appliesToSkuIds": [
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512"
+              ]
+            },
+            {
+              "id": "phone.model.vivo_x300_pro",
+              "label": "vivo X300 Pro",
+              "appliesToSkuIds": [
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.model.find_x9",
+              "label": "OPPO Find X9",
+              "appliesToSkuIds": [
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512"
+              ]
+            },
+            {
+              "id": "phone.model.find_x9_pro",
+              "label": "OPPO Find X9 Pro",
+              "appliesToSkuIds": [
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.ram",
+          "label": "运行内存",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.ram.8",
+              "label": "8 GB",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512"
+              ]
+            },
+            {
+              "id": "phone.ram.12",
+              "label": "12 GB",
+              "appliesToSkuIds": [
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.magic8.12.256",
+                "phone.xiaomi17.12.256",
+                "phone.vivo_x300.12.256",
+                "phone.find_x9.12.256"
+              ]
+            },
+            {
+              "id": "phone.ram.16",
+              "label": "16 GB",
+              "appliesToSkuIds": [
+                "phone.pixel11.16.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.storage",
+          "label": "存储容量",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.storage.256",
+              "label": "256 GB",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone18_pro.12.256",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.mate80.12.256",
+                "phone.magic8.12.256",
+                "phone.xiaomi17.12.256",
+                "phone.vivo_x300.12.256",
+                "phone.find_x9.12.256"
+              ]
+            },
+            {
+              "id": "phone.storage.512",
+              "label": "512 GB",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.magic8_pro.16.512",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512"
+              ]
+            },
+            {
+              "id": "phone.storage.1024",
+              "label": "1 TB",
+              "appliesToSkuIds": [
+                "phone.pura80_pro.16.1024",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.condition",
+          "label": "成色",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.condition.like_new",
+              "label": "近新",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.condition.light",
+              "label": "轻度使用",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.condition.visible",
+              "label": "明显痕迹",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.battery",
+          "label": "电池健康",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.battery.90_plus",
+              "label": "90% 及以上",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.battery.80_89",
+              "label": "80%–89%",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.battery.below_80",
+              "label": "低于 80%",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.battery.unknown",
+              "label": "未知 / 未检测",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.repair",
+          "label": "维修情况",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.repair.none",
+              "label": "无已知维修",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.repair.official",
+              "label": "官方维修",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.repair.third_party",
+              "label": "第三方维修",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.repair.unknown",
+              "label": "未知",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.defects",
+          "label": "瑕疵",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.defects.none",
+              "label": "未发现明显瑕疵",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.defects.screen_scratch",
+              "label": "屏幕划痕",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.defects.frame_dent",
+              "label": "边框磕碰",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.defects.camera_fault",
+              "label": "摄像头故障",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phone.accessories",
+          "label": "配件",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "phone.iphone17.8.256",
+            "phone.iphone17.8.512",
+            "phone.iphone18_pro.12.256",
+            "phone.iphone18_pro.12.512",
+            "phone.pixel10.12.256",
+            "phone.pixel11.12.256",
+            "phone.pixel11.16.512",
+            "phone.mate80.12.256",
+            "phone.mate80.12.512",
+            "phone.pura80_pro.12.512",
+            "phone.pura80_pro.16.1024",
+            "phone.magic8.12.256",
+            "phone.magic8_pro.16.512",
+            "phone.magic8_pro.16.1024",
+            "phone.xiaomi17.12.256",
+            "phone.xiaomi17.16.512",
+            "phone.xiaomi17_pro.16.512",
+            "phone.xiaomi17_pro.16.1024",
+            "phone.vivo_x300.12.256",
+            "phone.vivo_x300.16.512",
+            "phone.vivo_x300_pro.16.512",
+            "phone.vivo_x300_pro.16.1024",
+            "phone.find_x9.12.256",
+            "phone.find_x9.16.512",
+            "phone.find_x9_pro.16.512",
+            "phone.find_x9_pro.16.1024"
+          ],
+          "options": [
+            {
+              "id": "phone.accessories.none",
+              "label": "无配件",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.accessories.charger",
+              "label": "充电头",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.accessories.cable",
+              "label": "数据线",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            },
+            {
+              "id": "phone.accessories.box",
+              "label": "原包装",
+              "appliesToSkuIds": [
+                "phone.iphone17.8.256",
+                "phone.iphone17.8.512",
+                "phone.iphone18_pro.12.256",
+                "phone.iphone18_pro.12.512",
+                "phone.pixel10.12.256",
+                "phone.pixel11.12.256",
+                "phone.pixel11.16.512",
+                "phone.mate80.12.256",
+                "phone.mate80.12.512",
+                "phone.pura80_pro.12.512",
+                "phone.pura80_pro.16.1024",
+                "phone.magic8.12.256",
+                "phone.magic8_pro.16.512",
+                "phone.magic8_pro.16.1024",
+                "phone.xiaomi17.12.256",
+                "phone.xiaomi17.16.512",
+                "phone.xiaomi17_pro.16.512",
+                "phone.xiaomi17_pro.16.1024",
+                "phone.vivo_x300.12.256",
+                "phone.vivo_x300.16.512",
+                "phone.vivo_x300_pro.16.512",
+                "phone.vivo_x300_pro.16.1024",
+                "phone.find_x9.12.256",
+                "phone.find_x9.16.512",
+                "phone.find_x9_pro.16.512",
+                "phone.find_x9_pro.16.1024"
+              ]
+            }
+          ]
+        }
+      ],
+      "skus": [
+        {
+          "id": "phone.iphone17.8.256",
+          "label": "iPhone 17 · 8 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.apple",
+            "phone.model": "phone.model.iphone17",
+            "phone.ram": "phone.ram.8",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.iphone17.8.512",
+          "label": "iPhone 17 · 8 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.apple",
+            "phone.model": "phone.model.iphone17",
+            "phone.ram": "phone.ram.8",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.iphone18_pro.12.256",
+          "label": "iPhone 18 Pro · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.apple",
+            "phone.model": "phone.model.iphone18_pro",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.iphone18_pro.12.512",
+          "label": "iPhone 18 Pro · 12 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.apple",
+            "phone.model": "phone.model.iphone18_pro",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.pixel10.12.256",
+          "label": "Pixel 10 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.google",
+            "phone.model": "phone.model.pixel10",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.pixel11.12.256",
+          "label": "Pixel 11 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.google",
+            "phone.model": "phone.model.pixel11",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.pixel11.16.512",
+          "label": "Pixel 11 · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.google",
+            "phone.model": "phone.model.pixel11",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.mate80.12.256",
+          "label": "HUAWEI Mate 80 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.huawei",
+            "phone.model": "phone.model.mate80",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.mate80.12.512",
+          "label": "HUAWEI Mate 80 · 12 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.huawei",
+            "phone.model": "phone.model.mate80",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.pura80_pro.12.512",
+          "label": "HUAWEI Pura 80 Pro · 12 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.huawei",
+            "phone.model": "phone.model.pura80_pro",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.pura80_pro.16.1024",
+          "label": "HUAWEI Pura 80 Pro · 16 GB / 1 TB",
+          "configuration": {
+            "phone.brand": "phone.brand.huawei",
+            "phone.model": "phone.model.pura80_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.1024"
+          }
+        },
+        {
+          "id": "phone.magic8.12.256",
+          "label": "荣耀 Magic 8 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.honor",
+            "phone.model": "phone.model.magic8",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.magic8_pro.16.512",
+          "label": "荣耀 Magic 8 Pro · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.honor",
+            "phone.model": "phone.model.magic8_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.magic8_pro.16.1024",
+          "label": "荣耀 Magic 8 Pro · 16 GB / 1 TB",
+          "configuration": {
+            "phone.brand": "phone.brand.honor",
+            "phone.model": "phone.model.magic8_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.1024"
+          }
+        },
+        {
+          "id": "phone.xiaomi17.12.256",
+          "label": "Xiaomi 17 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.xiaomi",
+            "phone.model": "phone.model.xiaomi17",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.xiaomi17.16.512",
+          "label": "Xiaomi 17 · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.xiaomi",
+            "phone.model": "phone.model.xiaomi17",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.xiaomi17_pro.16.512",
+          "label": "Xiaomi 17 Pro · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.xiaomi",
+            "phone.model": "phone.model.xiaomi17_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.xiaomi17_pro.16.1024",
+          "label": "Xiaomi 17 Pro · 16 GB / 1 TB",
+          "configuration": {
+            "phone.brand": "phone.brand.xiaomi",
+            "phone.model": "phone.model.xiaomi17_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.1024"
+          }
+        },
+        {
+          "id": "phone.vivo_x300.12.256",
+          "label": "vivo X300 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.vivo",
+            "phone.model": "phone.model.vivo_x300",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.vivo_x300.16.512",
+          "label": "vivo X300 · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.vivo",
+            "phone.model": "phone.model.vivo_x300",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.vivo_x300_pro.16.512",
+          "label": "vivo X300 Pro · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.vivo",
+            "phone.model": "phone.model.vivo_x300_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.vivo_x300_pro.16.1024",
+          "label": "vivo X300 Pro · 16 GB / 1 TB",
+          "configuration": {
+            "phone.brand": "phone.brand.vivo",
+            "phone.model": "phone.model.vivo_x300_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.1024"
+          }
+        },
+        {
+          "id": "phone.find_x9.12.256",
+          "label": "OPPO Find X9 · 12 GB / 256 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.oppo",
+            "phone.model": "phone.model.find_x9",
+            "phone.ram": "phone.ram.12",
+            "phone.storage": "phone.storage.256"
+          }
+        },
+        {
+          "id": "phone.find_x9.16.512",
+          "label": "OPPO Find X9 · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.oppo",
+            "phone.model": "phone.model.find_x9",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.find_x9_pro.16.512",
+          "label": "OPPO Find X9 Pro · 16 GB / 512 GB",
+          "configuration": {
+            "phone.brand": "phone.brand.oppo",
+            "phone.model": "phone.model.find_x9_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.512"
+          }
+        },
+        {
+          "id": "phone.find_x9_pro.16.1024",
+          "label": "OPPO Find X9 Pro · 16 GB / 1 TB",
+          "configuration": {
+            "phone.brand": "phone.brand.oppo",
+            "phone.model": "phone.model.find_x9_pro",
+            "phone.ram": "phone.ram.16",
+            "phone.storage": "phone.storage.1024"
+          }
+        }
+      ],
+      "exclusiveGroups": [
+        {
+          "id": "phone.defects.none-exclusive",
+          "fieldId": "phone.defects",
+          "exclusiveOptionId": "phone.defects.none",
+          "otherOptionIds": [
+            "phone.defects.screen_scratch",
+            "phone.defects.frame_dent",
+            "phone.defects.camera_fault"
+          ]
+        },
+        {
+          "id": "phone.accessories.none-exclusive",
+          "fieldId": "phone.accessories",
+          "exclusiveOptionId": "phone.accessories.none",
+          "otherOptionIds": [
+            "phone.accessories.charger",
+            "phone.accessories.cable",
+            "phone.accessories.box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laptop",
+      "label": "笔记本",
+      "fields": [
+        {
+          "id": "laptop.brand",
+          "label": "品牌",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.brand.apple",
+              "label": "Apple",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048"
+              ]
+            },
+            {
+              "id": "laptop.brand.lenovo",
+              "label": "联想",
+              "appliesToSkuIds": [
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.brand.asus",
+              "label": "华硕",
+              "appliesToSkuIds": [
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.brand.hp",
+              "label": "惠普",
+              "appliesToSkuIds": [
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.brand.dell",
+              "label": "戴尔",
+              "appliesToSkuIds": [
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.model",
+          "label": "型号",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.model.air13_m5",
+              "label": "MacBook Air 13 (M5)",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024"
+              ]
+            },
+            {
+              "id": "laptop.model.pro14_m5pro",
+              "label": "MacBook Pro 14 (M5 Pro)",
+              "appliesToSkuIds": [
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048"
+              ]
+            },
+            {
+              "id": "laptop.model.thinkpad_x1_2026",
+              "label": "ThinkPad X1 Carbon Aura 2026",
+              "appliesToSkuIds": [
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048"
+              ]
+            },
+            {
+              "id": "laptop.model.legion_y7000p_2026",
+              "label": "拯救者 Y7000P 2026",
+              "appliesToSkuIds": [
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.model.xiaoxin_pro14_2026",
+              "label": "小新 Pro 14 2026",
+              "appliesToSkuIds": [
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.model.rog_strix_2026",
+              "label": "ROG 魔霸新锐 2026",
+              "appliesToSkuIds": [
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070"
+              ]
+            },
+            {
+              "id": "laptop.model.tianxuan7_pro_2026",
+              "label": "天选 7 Pro 2026",
+              "appliesToSkuIds": [
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.model.omen_pro16_2026",
+              "label": "暗影精灵 Pro 16 2026",
+              "appliesToSkuIds": [
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.model.zhan66_2026",
+              "label": "战66 2026",
+              "appliesToSkuIds": [
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.model.xps14_2026",
+              "label": "Dell XPS 14 2026",
+              "appliesToSkuIds": [
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060"
+              ]
+            },
+            {
+              "id": "laptop.model.alienware16_area51_2026",
+              "label": "Alienware 16 Area-51 2026",
+              "appliesToSkuIds": [
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.cpu",
+          "label": "CPU",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.cpu.m5",
+              "label": "Apple M5",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024"
+              ]
+            },
+            {
+              "id": "laptop.cpu.m5_pro",
+              "label": "Apple M5 Pro",
+              "appliesToSkuIds": [
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048"
+              ]
+            },
+            {
+              "id": "laptop.cpu.ultra7_255h",
+              "label": "Intel Core Ultra 7 255H",
+              "appliesToSkuIds": [
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060"
+              ]
+            },
+            {
+              "id": "laptop.cpu.ultra7_255hx",
+              "label": "Intel Core Ultra 7 255HX",
+              "appliesToSkuIds": [
+                "laptop.y7000p.16.1024.5060",
+                "laptop.omen_pro16.16.1024.5060"
+              ]
+            },
+            {
+              "id": "laptop.cpu.ultra9_285hx",
+              "label": "Intel Core Ultra 9 285HX",
+              "appliesToSkuIds": [
+                "laptop.y7000p.32.1024.5070",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.cpu.ryzen_ai9_365",
+              "label": "AMD Ryzen AI 9 365",
+              "appliesToSkuIds": [
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.cpu.ryzen9_9955hx",
+              "label": "AMD Ryzen 9 9955HX",
+              "appliesToSkuIds": [
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.gpu",
+          "label": "显卡",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.gpu.apple_igpu",
+              "label": "Apple 集成显卡",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048"
+              ]
+            },
+            {
+              "id": "laptop.gpu.intel_arc",
+              "label": "Intel Arc 核显",
+              "appliesToSkuIds": [
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512"
+              ]
+            },
+            {
+              "id": "laptop.gpu.amd_radeon",
+              "label": "AMD Radeon 核显",
+              "appliesToSkuIds": [
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024"
+              ]
+            },
+            {
+              "id": "laptop.gpu.rtx5060",
+              "label": "NVIDIA RTX 5060",
+              "appliesToSkuIds": [
+                "laptop.y7000p.16.1024.5060",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.xps14.32.1024.5060"
+              ]
+            },
+            {
+              "id": "laptop.gpu.rtx5070",
+              "label": "NVIDIA RTX 5070",
+              "appliesToSkuIds": [
+                "laptop.y7000p.32.1024.5070",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.alienware16.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.gpu.rtx5080",
+              "label": "NVIDIA RTX 5080",
+              "appliesToSkuIds": [
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.ram",
+          "label": "内存",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.ram.16",
+              "label": "16 GB",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.zhan66.16.512",
+                "laptop.xps14.16.512"
+              ]
+            },
+            {
+              "id": "laptop.ram.24",
+              "label": "24 GB",
+              "appliesToSkuIds": [
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024"
+              ]
+            },
+            {
+              "id": "laptop.ram.32",
+              "label": "32 GB",
+              "appliesToSkuIds": [
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.ram.64",
+              "label": "64 GB",
+              "appliesToSkuIds": [
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.disk",
+          "label": "硬盘",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.disk.512",
+              "label": "512 GB SSD",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.zhan66.16.512",
+                "laptop.xps14.16.512"
+              ]
+            },
+            {
+              "id": "laptop.disk.1024",
+              "label": "1 TB SSD",
+              "appliesToSkuIds": [
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070"
+              ]
+            },
+            {
+              "id": "laptop.disk.2048",
+              "label": "2 TB SSD",
+              "appliesToSkuIds": [
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.condition",
+          "label": "成色",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.condition.like_new",
+              "label": "近新",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.condition.light",
+              "label": "轻度使用",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.condition.visible",
+              "label": "明显痕迹",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.endurance",
+          "label": "续航分档",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.endurance.6_plus",
+              "label": "6 小时及以上",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.endurance.3_6",
+              "label": "3–6 小时",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.endurance.below_3",
+              "label": "不足 3 小时",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.endurance.unknown",
+              "label": "未知 / 未检测",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.keyboard",
+          "label": "键盘状态",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.keyboard.normal",
+              "label": "正常",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.keyboard.worn",
+              "label": "键帽磨损",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.keyboard.fault",
+              "label": "按键异常",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.keyboard.unknown",
+              "label": "未知",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.defects",
+          "label": "瑕疵",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.defects.none",
+              "label": "未发现明显瑕疵",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.defects.case_scratch",
+              "label": "外壳划痕",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.defects.bright_pixel",
+              "label": "屏幕亮点",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.defects.hinge_loose",
+              "label": "转轴松动",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laptop.accessories",
+          "label": "配件",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "laptop.air_m5.16.512",
+            "laptop.air_m5.24.1024",
+            "laptop.pro14_m5pro.24.1024",
+            "laptop.pro14_m5pro.32.2048",
+            "laptop.thinkpad_x1.32.1024",
+            "laptop.thinkpad_x1.32.2048",
+            "laptop.y7000p.16.1024.5060",
+            "laptop.y7000p.32.1024.5070",
+            "laptop.xiaoxin_pro14.16.512",
+            "laptop.xiaoxin_pro14.32.1024",
+            "laptop.rog_strix.16.1024.5060",
+            "laptop.rog_strix.32.2048.5070",
+            "laptop.tianxuan7.16.1024.5060",
+            "laptop.tianxuan7.32.1024.5070",
+            "laptop.omen_pro16.16.1024.5060",
+            "laptop.omen_pro16.32.1024.5070",
+            "laptop.zhan66.16.512",
+            "laptop.zhan66.32.1024",
+            "laptop.xps14.16.512",
+            "laptop.xps14.32.1024.5060",
+            "laptop.alienware16.32.1024.5070",
+            "laptop.alienware16.64.2048.5080"
+          ],
+          "options": [
+            {
+              "id": "laptop.accessories.none",
+              "label": "无配件",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.accessories.adapter",
+              "label": "电源适配器",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.accessories.bag",
+              "label": "电脑包",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            },
+            {
+              "id": "laptop.accessories.box",
+              "label": "原包装",
+              "appliesToSkuIds": [
+                "laptop.air_m5.16.512",
+                "laptop.air_m5.24.1024",
+                "laptop.pro14_m5pro.24.1024",
+                "laptop.pro14_m5pro.32.2048",
+                "laptop.thinkpad_x1.32.1024",
+                "laptop.thinkpad_x1.32.2048",
+                "laptop.y7000p.16.1024.5060",
+                "laptop.y7000p.32.1024.5070",
+                "laptop.xiaoxin_pro14.16.512",
+                "laptop.xiaoxin_pro14.32.1024",
+                "laptop.rog_strix.16.1024.5060",
+                "laptop.rog_strix.32.2048.5070",
+                "laptop.tianxuan7.16.1024.5060",
+                "laptop.tianxuan7.32.1024.5070",
+                "laptop.omen_pro16.16.1024.5060",
+                "laptop.omen_pro16.32.1024.5070",
+                "laptop.zhan66.16.512",
+                "laptop.zhan66.32.1024",
+                "laptop.xps14.16.512",
+                "laptop.xps14.32.1024.5060",
+                "laptop.alienware16.32.1024.5070",
+                "laptop.alienware16.64.2048.5080"
+              ]
+            }
+          ]
+        }
+      ],
+      "skus": [
+        {
+          "id": "laptop.air_m5.16.512",
+          "label": "MacBook Air 13 (M5) · 16 GB / 512 GB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.apple",
+            "laptop.model": "laptop.model.air13_m5",
+            "laptop.cpu": "laptop.cpu.m5",
+            "laptop.gpu": "laptop.gpu.apple_igpu",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.512"
+          }
+        },
+        {
+          "id": "laptop.air_m5.24.1024",
+          "label": "MacBook Air 13 (M5) · 24 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.apple",
+            "laptop.model": "laptop.model.air13_m5",
+            "laptop.cpu": "laptop.cpu.m5",
+            "laptop.gpu": "laptop.gpu.apple_igpu",
+            "laptop.ram": "laptop.ram.24",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.pro14_m5pro.24.1024",
+          "label": "MacBook Pro 14 (M5 Pro) · 24 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.apple",
+            "laptop.model": "laptop.model.pro14_m5pro",
+            "laptop.cpu": "laptop.cpu.m5_pro",
+            "laptop.gpu": "laptop.gpu.apple_igpu",
+            "laptop.ram": "laptop.ram.24",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.pro14_m5pro.32.2048",
+          "label": "MacBook Pro 14 (M5 Pro) · 32 GB / 2 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.apple",
+            "laptop.model": "laptop.model.pro14_m5pro",
+            "laptop.cpu": "laptop.cpu.m5_pro",
+            "laptop.gpu": "laptop.gpu.apple_igpu",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.2048"
+          }
+        },
+        {
+          "id": "laptop.thinkpad_x1.32.1024",
+          "label": "ThinkPad X1 Carbon Aura 2026 · Ultra 7 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.thinkpad_x1_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.intel_arc",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.thinkpad_x1.32.2048",
+          "label": "ThinkPad X1 Carbon Aura 2026 · Ultra 7 / 32 GB / 2 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.thinkpad_x1_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.intel_arc",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.2048"
+          }
+        },
+        {
+          "id": "laptop.y7000p.16.1024.5060",
+          "label": "拯救者 Y7000P 2026 · Ultra 7 HX / RTX 5060 / 16 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.legion_y7000p_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255hx",
+            "laptop.gpu": "laptop.gpu.rtx5060",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.y7000p.32.1024.5070",
+          "label": "拯救者 Y7000P 2026 · Ultra 9 HX / RTX 5070 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.legion_y7000p_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5070",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.xiaoxin_pro14.16.512",
+          "label": "小新 Pro 14 2026 · Ryzen AI 9 / 16 GB / 512 GB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.xiaoxin_pro14_2026",
+            "laptop.cpu": "laptop.cpu.ryzen_ai9_365",
+            "laptop.gpu": "laptop.gpu.amd_radeon",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.512"
+          }
+        },
+        {
+          "id": "laptop.xiaoxin_pro14.32.1024",
+          "label": "小新 Pro 14 2026 · Ryzen AI 9 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.lenovo",
+            "laptop.model": "laptop.model.xiaoxin_pro14_2026",
+            "laptop.cpu": "laptop.cpu.ryzen_ai9_365",
+            "laptop.gpu": "laptop.gpu.amd_radeon",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.rog_strix.16.1024.5060",
+          "label": "ROG 魔霸新锐 2026 · Ultra 9 HX / RTX 5060 / 16 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.asus",
+            "laptop.model": "laptop.model.rog_strix_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5060",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.rog_strix.32.2048.5070",
+          "label": "ROG 魔霸新锐 2026 · Ultra 9 HX / RTX 5070 / 32 GB / 2 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.asus",
+            "laptop.model": "laptop.model.rog_strix_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5070",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.2048"
+          }
+        },
+        {
+          "id": "laptop.tianxuan7.16.1024.5060",
+          "label": "天选 7 Pro 2026 · Ryzen 9 9955HX / RTX 5060 / 16 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.asus",
+            "laptop.model": "laptop.model.tianxuan7_pro_2026",
+            "laptop.cpu": "laptop.cpu.ryzen9_9955hx",
+            "laptop.gpu": "laptop.gpu.rtx5060",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.tianxuan7.32.1024.5070",
+          "label": "天选 7 Pro 2026 · Ryzen 9 9955HX / RTX 5070 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.asus",
+            "laptop.model": "laptop.model.tianxuan7_pro_2026",
+            "laptop.cpu": "laptop.cpu.ryzen9_9955hx",
+            "laptop.gpu": "laptop.gpu.rtx5070",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.omen_pro16.16.1024.5060",
+          "label": "暗影精灵 Pro 16 2026 · Ultra 7 HX / RTX 5060 / 16 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.hp",
+            "laptop.model": "laptop.model.omen_pro16_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255hx",
+            "laptop.gpu": "laptop.gpu.rtx5060",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.omen_pro16.32.1024.5070",
+          "label": "暗影精灵 Pro 16 2026 · Ultra 9 HX / RTX 5070 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.hp",
+            "laptop.model": "laptop.model.omen_pro16_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5070",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.zhan66.16.512",
+          "label": "战66 2026 · Ultra 7 / 16 GB / 512 GB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.hp",
+            "laptop.model": "laptop.model.zhan66_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.intel_arc",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.512"
+          }
+        },
+        {
+          "id": "laptop.zhan66.32.1024",
+          "label": "战66 2026 · Ultra 7 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.hp",
+            "laptop.model": "laptop.model.zhan66_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.intel_arc",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.xps14.16.512",
+          "label": "Dell XPS 14 2026 · Ultra 7 / 16 GB / 512 GB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.dell",
+            "laptop.model": "laptop.model.xps14_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.intel_arc",
+            "laptop.ram": "laptop.ram.16",
+            "laptop.disk": "laptop.disk.512"
+          }
+        },
+        {
+          "id": "laptop.xps14.32.1024.5060",
+          "label": "Dell XPS 14 2026 · Ultra 7 / RTX 5060 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.dell",
+            "laptop.model": "laptop.model.xps14_2026",
+            "laptop.cpu": "laptop.cpu.ultra7_255h",
+            "laptop.gpu": "laptop.gpu.rtx5060",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.alienware16.32.1024.5070",
+          "label": "Alienware 16 Area-51 2026 · Ultra 9 HX / RTX 5070 / 32 GB / 1 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.dell",
+            "laptop.model": "laptop.model.alienware16_area51_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5070",
+            "laptop.ram": "laptop.ram.32",
+            "laptop.disk": "laptop.disk.1024"
+          }
+        },
+        {
+          "id": "laptop.alienware16.64.2048.5080",
+          "label": "Alienware 16 Area-51 2026 · Ultra 9 HX / RTX 5080 / 64 GB / 2 TB",
+          "configuration": {
+            "laptop.brand": "laptop.brand.dell",
+            "laptop.model": "laptop.model.alienware16_area51_2026",
+            "laptop.cpu": "laptop.cpu.ultra9_285hx",
+            "laptop.gpu": "laptop.gpu.rtx5080",
+            "laptop.ram": "laptop.ram.64",
+            "laptop.disk": "laptop.disk.2048"
+          }
+        }
+      ],
+      "exclusiveGroups": [
+        {
+          "id": "laptop.defects.none-exclusive",
+          "fieldId": "laptop.defects",
+          "exclusiveOptionId": "laptop.defects.none",
+          "otherOptionIds": [
+            "laptop.defects.case_scratch",
+            "laptop.defects.bright_pixel",
+            "laptop.defects.hinge_loose"
+          ]
+        },
+        {
+          "id": "laptop.accessories.none-exclusive",
+          "fieldId": "laptop.accessories",
+          "exclusiveOptionId": "laptop.accessories.none",
+          "otherOptionIds": [
+            "laptop.accessories.adapter",
+            "laptop.accessories.bag",
+            "laptop.accessories.box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pad",
+      "label": "平板",
+      "fields": [
+        {
+          "id": "pad.brand",
+          "label": "品牌",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.brand.apple",
+              "label": "Apple",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular"
+              ]
+            },
+            {
+              "id": "pad.brand.huawei",
+              "label": "华为",
+              "appliesToSkuIds": [
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.model",
+          "label": "型号",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.model.ipad_pro_11_m5",
+              "label": "iPad Pro 11 (M5)",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular"
+              ]
+            },
+            {
+              "id": "pad.model.ipad_pro_13_m5",
+              "label": "iPad Pro 13 (M5)",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular"
+              ]
+            },
+            {
+              "id": "pad.model.ipad_air_11_m4",
+              "label": "iPad Air 11 (M4)",
+              "appliesToSkuIds": [
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular"
+              ]
+            },
+            {
+              "id": "pad.model.matepad_pro_max_13_2_2026",
+              "label": "MatePad Pro Max 13.2 (2026)",
+              "appliesToSkuIds": [
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular"
+              ]
+            },
+            {
+              "id": "pad.model.matepad_pro_12_2_2026",
+              "label": "MatePad Pro 12.2 (2026)",
+              "appliesToSkuIds": [
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.model.matepad_air_2026",
+              "label": "MatePad Air (2026)",
+              "appliesToSkuIds": [
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.cpu",
+          "label": "芯片",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.cpu.m5",
+              "label": "Apple M5",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular"
+              ]
+            },
+            {
+              "id": "pad.cpu.m4",
+              "label": "Apple M4",
+              "appliesToSkuIds": [
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular"
+              ]
+            },
+            {
+              "id": "pad.cpu.kirin_t93_pro",
+              "label": "麒麟 T93 Pro",
+              "appliesToSkuIds": [
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.cpu.kirin_t93",
+              "label": "麒麟 T93",
+              "appliesToSkuIds": [
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.ram",
+          "label": "内存",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.ram.8",
+              "label": "8 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_air.8.256.wifi"
+              ]
+            },
+            {
+              "id": "pad.ram.12",
+              "label": "12 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.ram.16",
+              "label": "16 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.matepad_pro_max.16.1024.cellular"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.storage",
+          "label": "存储容量",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.storage.128",
+              "label": "128 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_air_11_m4.8.128.wifi"
+              ]
+            },
+            {
+              "id": "pad.storage.256",
+              "label": "256 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_air.8.256.wifi"
+              ]
+            },
+            {
+              "id": "pad.storage.512",
+              "label": "512 GB",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.storage.1024",
+              "label": "1 TB",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.matepad_pro_max.16.1024.cellular"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.network",
+          "label": "网络版本",
+          "selection": "single",
+          "kind": "configuration",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.network.wifi",
+              "label": "Wi-Fi 版",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.network.cellular",
+              "label": "蜂窝版",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.16.1024.cellular"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.condition",
+          "label": "成色",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.condition.like_new",
+              "label": "近新",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.condition.light",
+              "label": "轻度使用",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.condition.visible",
+              "label": "明显痕迹",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.battery",
+          "label": "电池健康",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.battery.90_plus",
+              "label": "90% 及以上",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.battery.80_89",
+              "label": "80%–89%",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.battery.below_80",
+              "label": "低于 80%",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.battery.unknown",
+              "label": "未知 / 未检测",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.repair",
+          "label": "维修情况",
+          "selection": "single",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.repair.none",
+              "label": "无已知维修",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.repair.official",
+              "label": "官方维修",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.repair.third_party",
+              "label": "第三方维修",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.repair.unknown",
+              "label": "未知",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.defects",
+          "label": "瑕疵",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.defects.none",
+              "label": "未发现明显瑕疵",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.defects.screen_scratch",
+              "label": "屏幕划痕",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.defects.frame_dent",
+              "label": "边框磕碰",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.defects.bright_pixel",
+              "label": "屏幕亮点",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.defects.camera_fault",
+              "label": "摄像头故障",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad.accessories",
+          "label": "配件",
+          "selection": "multi",
+          "kind": "condition",
+          "required": true,
+          "appliesToSkuIds": [
+            "pad.ipad_pro_11_m5.12.256.wifi",
+            "pad.ipad_pro_11_m5.16.1024.cellular",
+            "pad.ipad_pro_13_m5.12.512.wifi",
+            "pad.ipad_pro_13_m5.16.1024.cellular",
+            "pad.ipad_air_11_m4.8.128.wifi",
+            "pad.ipad_air_11_m4.8.256.cellular",
+            "pad.matepad_pro_max.12.512.wifi",
+            "pad.matepad_pro_max.16.1024.cellular",
+            "pad.matepad_pro_12_2.12.256.wifi",
+            "pad.matepad_pro_12_2.12.512.wifi",
+            "pad.matepad_air.8.256.wifi",
+            "pad.matepad_air.12.512.wifi"
+          ],
+          "options": [
+            {
+              "id": "pad.accessories.none",
+              "label": "无配件",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.accessories.charger",
+              "label": "充电器",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.accessories.stylus",
+              "label": "手写笔",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.accessories.keyboard",
+              "label": "键盘保护套",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            },
+            {
+              "id": "pad.accessories.box",
+              "label": "原包装",
+              "appliesToSkuIds": [
+                "pad.ipad_pro_11_m5.12.256.wifi",
+                "pad.ipad_pro_11_m5.16.1024.cellular",
+                "pad.ipad_pro_13_m5.12.512.wifi",
+                "pad.ipad_pro_13_m5.16.1024.cellular",
+                "pad.ipad_air_11_m4.8.128.wifi",
+                "pad.ipad_air_11_m4.8.256.cellular",
+                "pad.matepad_pro_max.12.512.wifi",
+                "pad.matepad_pro_max.16.1024.cellular",
+                "pad.matepad_pro_12_2.12.256.wifi",
+                "pad.matepad_pro_12_2.12.512.wifi",
+                "pad.matepad_air.8.256.wifi",
+                "pad.matepad_air.12.512.wifi"
+              ]
+            }
+          ]
+        }
+      ],
+      "skus": [
+        {
+          "id": "pad.ipad_pro_11_m5.12.256.wifi",
+          "label": "iPad Pro 11 (M5) · 12 GB / 256 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_pro_11_m5",
+            "pad.cpu": "pad.cpu.m5",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.256",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.ipad_pro_11_m5.16.1024.cellular",
+          "label": "iPad Pro 11 (M5) · 16 GB / 1 TB · 蜂窝版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_pro_11_m5",
+            "pad.cpu": "pad.cpu.m5",
+            "pad.ram": "pad.ram.16",
+            "pad.storage": "pad.storage.1024",
+            "pad.network": "pad.network.cellular"
+          }
+        },
+        {
+          "id": "pad.ipad_pro_13_m5.12.512.wifi",
+          "label": "iPad Pro 13 (M5) · 12 GB / 512 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_pro_13_m5",
+            "pad.cpu": "pad.cpu.m5",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.512",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.ipad_pro_13_m5.16.1024.cellular",
+          "label": "iPad Pro 13 (M5) · 16 GB / 1 TB · 蜂窝版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_pro_13_m5",
+            "pad.cpu": "pad.cpu.m5",
+            "pad.ram": "pad.ram.16",
+            "pad.storage": "pad.storage.1024",
+            "pad.network": "pad.network.cellular"
+          }
+        },
+        {
+          "id": "pad.ipad_air_11_m4.8.128.wifi",
+          "label": "iPad Air 11 (M4) · 8 GB / 128 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_air_11_m4",
+            "pad.cpu": "pad.cpu.m4",
+            "pad.ram": "pad.ram.8",
+            "pad.storage": "pad.storage.128",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.ipad_air_11_m4.8.256.cellular",
+          "label": "iPad Air 11 (M4) · 8 GB / 256 GB · 蜂窝版",
+          "configuration": {
+            "pad.brand": "pad.brand.apple",
+            "pad.model": "pad.model.ipad_air_11_m4",
+            "pad.cpu": "pad.cpu.m4",
+            "pad.ram": "pad.ram.8",
+            "pad.storage": "pad.storage.256",
+            "pad.network": "pad.network.cellular"
+          }
+        },
+        {
+          "id": "pad.matepad_pro_max.12.512.wifi",
+          "label": "MatePad Pro Max 13.2 (2026) · 12 GB / 512 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_pro_max_13_2_2026",
+            "pad.cpu": "pad.cpu.kirin_t93_pro",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.512",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.matepad_pro_max.16.1024.cellular",
+          "label": "MatePad Pro Max 13.2 (2026) · 16 GB / 1 TB · 蜂窝版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_pro_max_13_2_2026",
+            "pad.cpu": "pad.cpu.kirin_t93_pro",
+            "pad.ram": "pad.ram.16",
+            "pad.storage": "pad.storage.1024",
+            "pad.network": "pad.network.cellular"
+          }
+        },
+        {
+          "id": "pad.matepad_pro_12_2.12.256.wifi",
+          "label": "MatePad Pro 12.2 (2026) · 12 GB / 256 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_pro_12_2_2026",
+            "pad.cpu": "pad.cpu.kirin_t93_pro",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.256",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.matepad_pro_12_2.12.512.wifi",
+          "label": "MatePad Pro 12.2 (2026) · 12 GB / 512 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_pro_12_2_2026",
+            "pad.cpu": "pad.cpu.kirin_t93_pro",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.512",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.matepad_air.8.256.wifi",
+          "label": "MatePad Air (2026) · 8 GB / 256 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_air_2026",
+            "pad.cpu": "pad.cpu.kirin_t93",
+            "pad.ram": "pad.ram.8",
+            "pad.storage": "pad.storage.256",
+            "pad.network": "pad.network.wifi"
+          }
+        },
+        {
+          "id": "pad.matepad_air.12.512.wifi",
+          "label": "MatePad Air (2026) · 12 GB / 512 GB · Wi-Fi 版",
+          "configuration": {
+            "pad.brand": "pad.brand.huawei",
+            "pad.model": "pad.model.matepad_air_2026",
+            "pad.cpu": "pad.cpu.kirin_t93",
+            "pad.ram": "pad.ram.12",
+            "pad.storage": "pad.storage.512",
+            "pad.network": "pad.network.wifi"
+          }
+        }
+      ],
+      "exclusiveGroups": [
+        {
+          "id": "pad.defects.none-exclusive",
+          "fieldId": "pad.defects",
+          "exclusiveOptionId": "pad.defects.none",
+          "otherOptionIds": [
+            "pad.defects.screen_scratch",
+            "pad.defects.frame_dent",
+            "pad.defects.bright_pixel",
+            "pad.defects.camera_fault"
+          ]
+        },
+        {
+          "id": "pad.accessories.none-exclusive",
+          "fieldId": "pad.accessories",
+          "exclusiveOptionId": "pad.accessories.none",
+          "otherOptionIds": [
+            "pad.accessories.charger",
+            "pad.accessories.stylus",
+            "pad.accessories.keyboard",
+            "pad.accessories.box"
+          ]
+        }
+      ]
+    }
+  ]
+}

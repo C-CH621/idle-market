@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: identity
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+  datasource:
+    url: ${DB_JDBC_BASE:jdbc:opengauss://127.0.0.1:15432/postgres}?currentSchema=identity&sslmode=disable&connectTimeout=5&socketTimeout=15
+    username: identity_app
+    password: ${IDENTITY_DB_PASSWORD}
+    driver-class-name: org.opengauss.Driver
+    hikari:
+      maximum-pool-size: 8
+      connection-timeout: 5000
+auth:
+  jwt-secret: ${JWT_SECRET}
+  token-ttl-seconds: ${JWT_TTL_SECONDS:7200}
+server:
+  port: ${IDENTITY_PORT:18081}
+  error:
+    include-message: never
+    include-stacktrace: never
+  tomcat:
+    max-http-form-post-size: 128KB
+

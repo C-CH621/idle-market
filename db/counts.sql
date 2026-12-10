@@ -1,0 +1,13 @@
+SELECT 'migrations=' || count(*) FROM project_meta.schema_migrations;
+SELECT 'catalog_versions=' || count(*) FROM trade.catalog_versions;
+SELECT 'categories=' || count(*) FROM trade.categories;
+SELECT 'skus=' || count(*) FROM trade.skus;
+SELECT 'fields=' || count(*) FROM trade.fields;
+SELECT 'options=' || count(*) FROM trade.options;
+SELECT 'field_skus=' || count(*) FROM trade.field_skus;
+SELECT 'option_skus=' || count(*) FROM trade.option_skus;
+SELECT 'exclusions=' || count(*) FROM trade.option_exclusions;
+SELECT 'users=' || count(*) FROM identity.users WHERE id='stage2-jdbc-user';
+SELECT 'listings=' || count(*) FROM trade.listings WHERE id='stage2-jdbc-listing';
+SELECT 'identity_probe=' || id || '|' || username || '|' || md5(password_hash) || '|' || created_at FROM identity.users WHERE id='stage2-jdbc-user';
+SELECT 'trade_probe=' || id || '|' || title || '|' || price_fen || '|' || created_at FROM trade.listings WHERE id='stage2-jdbc-listing';

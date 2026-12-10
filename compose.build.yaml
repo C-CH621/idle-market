@@ -1,0 +1,21 @@
+services:
+  web:
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+  identity:
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: services/identity/Dockerfile
+  trade:
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: services/trade/Dockerfile
+  ai:
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: services/ai/Dockerfile
